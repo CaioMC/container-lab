@@ -1,0 +1,12 @@
+# Screenshots: imagens não viram nós úteis
+docs/screenshots/
+# Saídas brutas da sonda (JSON grandes, com ids do proxy)
+docs/sonda/
+# Fixture SSE capturada do proxy
+container-lab-server/src/test/resources/
+# Build e dependências
+container-lab-server/target/
+container-lab-web/node_modules/
+container-lab-web/dist/
+# Configuração do próprio Claude/graphify
+.claude/

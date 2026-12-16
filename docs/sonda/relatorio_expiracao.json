@@ -1,0 +1,32 @@
+{
+  "deployment": "gpt-5.4-mini-openai-org-1",
+  "containers": [
+    "cntr_6b2274257a908193b046320475e7f3ec02f24811635a2cbd",
+    "cntr_6b227428abe881939c8dfe6470fe8f990792251a53b9a0d0"
+  ],
+  "criado_em_utc": "11:21:14",
+  "tentativas": [
+    {
+      "http": 200,
+      "segundos": 2.9,
+      "orgs": [
+        "gpt-5.4-mini-openai-org-1"
+      ],
+      "containers": [
+        "cntr_6b2274257a908193b046320475e7f3ec02f24811635a2cbd"
+      ],
+      "logs": [
+        "True\n"
+      ],
+      "container": "cntr_6b2274257a908193b046320475e7f3ec02f24811635a2cbd",
+      "ocioso_min": 18.0
+    },
+    {
+      "http": 400,
+      "segundos": 0.6,
+      "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Container is expired.\\\",\\n    \\\"type\\\": \\\"invalid_request_error\\\",\\n    \\\"param\\\": null,\\n    \\\"co",
+      "container": "cntr_6b227428abe881939c8dfe6470fe8f990792251a53b9a0d0",
+      "ocioso_min": 21.0
+    }
+  ]
+}

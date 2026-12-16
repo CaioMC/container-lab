@@ -1,0 +1,207 @@
+{
+  "container": "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09",
+  "org_origem": "gpt-5.4-mini-openai-org-1",
+  "variantes": {
+    "A_id_codificado": {
+      "reuso_ok": "0/4",
+      "tentativas": [
+        {
+          "http": 400,
+          "segundos": 0.4,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Invalid 'tools[0].container': string too long. Expected a string with maximum length 64, but got a"
+        },
+        {
+          "http": 400,
+          "segundos": 0.5,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Invalid 'tools[0].container': string too long. Expected a string with maximum length 64, but got a"
+        },
+        {
+          "http": 400,
+          "segundos": 0.5,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Invalid 'tools[0].container': string too long. Expected a string with maximum length 64, but got a"
+        },
+        {
+          "http": 400,
+          "segundos": 0.6,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Invalid 'tools[0].container': string too long. Expected a string with maximum length 64, but got a"
+        }
+      ]
+    },
+    "B_id_cru": {
+      "reuso_ok": "3/4",
+      "tentativas": [
+        {
+          "http": 404,
+          "segundos": 0.6,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Container with id 'cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09' not found.\\\",\\n    \\\"typ"
+        },
+        {
+          "http": 200,
+          "segundos": 4.3,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        },
+        {
+          "http": 200,
+          "segundos": 2.5,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        },
+        {
+          "http": 200,
+          "segundos": 2.7,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        }
+      ]
+    },
+    "C_id_cru_model_deployment": {
+      "reuso_ok": "4/4",
+      "tentativas": [
+        {
+          "http": 200,
+          "segundos": 3.5,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        },
+        {
+          "http": 200,
+          "segundos": 2.5,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        },
+        {
+          "http": 200,
+          "segundos": 2.3,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        },
+        {
+          "http": 200,
+          "segundos": 2.7,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        }
+      ]
+    },
+    "D_id_cru_specific_deployment": {
+      "reuso_ok": "0/4",
+      "tentativas": [
+        {
+          "http": 429,
+          "segundos": 0.5,
+          "erro": "{\"error\":{\"message\":\"No deployments available for selected model, Try again in 5 seconds. Passed model=gpt-5.4-mini-openai-org-1. pre-call-checks=False, cooldown_list=[]\",\"type\":\"rate_limit_error\",\"pa"
+        },
+        {
+          "http": 429,
+          "segundos": 0.4,
+          "erro": "{\"error\":{\"message\":\"No deployments available for selected model, Try again in 5 seconds. Passed model=gpt-5.4-mini-openai-org-1. pre-call-checks=False, cooldown_list=[]\",\"type\":\"rate_limit_error\",\"pa"
+        },
+        {
+          "http": 429,
+          "segundos": 0.6,
+          "erro": "{\"error\":{\"message\":\"No deployments available for selected model, Try again in 5 seconds. Passed model=gpt-5.4-mini-openai-org-1. pre-call-checks=False, cooldown_list=[]\",\"type\":\"rate_limit_error\",\"pa"
+        },
+        {
+          "http": 429,
+          "segundos": 0.4,
+          "erro": "{\"error\":{\"message\":\"No deployments available for selected model, Try again in 5 seconds. Passed model=gpt-5.4-mini-openai-org-1. pre-call-checks=False, cooldown_list=[]\",\"type\":\"rate_limit_error\",\"pa"
+        }
+      ]
+    },
+    "E_previous_response_id": {
+      "reuso_ok": "2/4",
+      "tentativas": [
+        {
+          "http": 400,
+          "segundos": 0.6,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Previous response with id 'resp_092d1523f020b420006b2273e1d9c887d18c7a4c369b4d8e28' not found.\\\",\\"
+        },
+        {
+          "http": 200,
+          "segundos": 2.5,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        },
+        {
+          "http": 400,
+          "segundos": 0.8,
+          "erro": "{\"error\":{\"message\":\"litellm.BadRequestError: OpenAIException - {\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Previous response with id 'resp_092d1523f020b420006b2273e1d9c887d18c7a4c369b4d8e28' not found.\\\",\\"
+        },
+        {
+          "http": 200,
+          "segundos": 2.6,
+          "orgs": [
+            "gpt-5.4-mini-openai-org-1"
+          ],
+          "containers": [
+            "cntr_6b2273e203cc819386f8c21d15e1c7950eb2518ced1cbf09"
+          ],
+          "logs": [
+            "True\n"
+          ]
+        }
+      ]
+    }
+  },
+  "containers_api_com_id_codificado": {
+    "GET /containers/{id_codificado}": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title",
+    "GET /containers/{id_codificado}/files": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title"
+  }
+}

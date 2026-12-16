@@ -1,0 +1,151 @@
+{
+  "id": "resp_GpEvXdj2kH4aOWc7b1dInUPDbhPhO-zD-TF9vCYf_MHjzpoPXDmDR-VApcho2Vn0AA3AeqtzxRF6_8J4G7t9yQGQOLI2AvXIWKh9u6tF-bDwh7Zjd79FBGflN0zaMBXpDJkb3ZcGHFPLoYMk0dq4pIZa8LK7Bmk82wZdRZd8j1XfeDwgmxtO1aBJBJv6SjvCSusMZifgySVv8OfIcix87HltSAFRX6cbCEg-crhxzV9ORCSZL5XUi0LFygNxAJaMaceCzVLnIVak1imtV2ipNh_xetVnohwBhBjaaAohy6FkUsBsWT5VbMPBHNJT1HZfTjpUqy4XLU80U85UBazaVjVQPHzB5LPqpKbREBIqV6phe4GXOsuHMLBJ1EGJODiqx-6Vt06PofkHXwynOcSp_ErfTSqi6SZmM7Jq-PYw-JziQGgBgkzA2ec=",
+  "created_at": 1797367408,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "gpt-5.4-mini",
+  "object": "response",
+  "output": [
+    {
+      "id": "ci_0eb01593b8ec1c24006b21a670828887d18860c969d81b8b21",
+      "code": "from reportlab.lib.pagesizes import A4\nfrom reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak\nfrom reportlab.lib import colors\nfrom reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle\nfrom reportlab.lib.enums import TA_CENTER, TA_LEFT\nfrom reportlab.lib.units import cm\nfrom docx import Document\nfrom docx.shared import Pt, Cm\nfrom docx.enum.text import WD_ALIGN_PARAGRAPH\nfrom docx.enum.section import WD_SECTION\nfrom docx.oxml import OxmlElement\nfrom docx.oxml.ns import qn\nfrom datetime import datetime\nimport os\n\npdf_path = \"/mnt/data/vendas.pdf\"\ndocx_path = \"/mnt/data/vendas.docx\"\n\n# Dados fictícios\ntitulo = \"Relatório de Vendas - 2026\"\nsubtitulo = \"Documento fictício para fins de demonstração\"\ndata_geracao = datetime.now().strftime(\"%d/%m/%Y %H:%M\")\n\nresumo = [\n    [\"Indicador\", \"Valor\"],\n    [\"Faturamento bruto\", \"R$ 428.500,00\"],\n    [\"Descontos concedidos\", \"R$ 18.250,00\"],\n    [\"Faturamento líquido\", \"R$ 410.250,00\"],\n    [\"Pedidos realizados\", \"1.284\"],\n    [\"Ticket médio\", \"R$ 319,54\"],\n]\n\nvendas_mensais = [\n    [\"Mês\", \"Pedidos\", \"Faturamento\", \"Crescimento\"],\n    [\"Janeiro\", \"102\", \"R$ 31.200,00\", \"—\"],\n    [\"Fevereiro\", \"110\", \"R$ 34.450,00\", \"+10,4%\"],\n    [\"Março\", \"119\", \"R$ 38.020,00\", \"+10,4%\"],\n    [\"Abril\", \"123\", \"R$ 39.880,00\", \"+4,9%\"],\n    [\"Maio\", \"128\", \"R$ 41.600,00\", \"+4,3%\"],\n    [\"Junho\", \"131\", \"R$ 43.150,00\", \"+3,7%\"],\n]\n\nprincipais_produtos = [\n    [\"Produto\", \"Unidades\", \"Receita\"],\n    [\"Produto Alpha\", \"420\", \"R$ 126.000,00\"],\n    [\"Produto Beta\", \"310\", \"R$ 93.000,00\"],\n    [\"Produto Gama\", \"275\", \"R$ 82.500,00\"],\n    [\"Produto Delta\", \"198\", \"R$ 59.400,00\"],\n]\n\nanalise = [\n    \"O primeiro semestre apresentou crescimento constante, com destaque para os meses de março e maio.\",\n    \"A linha de produtos premium manteve a maior margem de contribuição, impulsionando o faturamento líquido.\",\n    \"A taxa de conversão melhorou após ajustes na estratégia comercial e campanhas segmentadas.\",\n]\n\n# Helpers para DOCX\ndef set_cell_shading(cell, fill):\n    tcPr = cell._tc.get_or_add_tcPr()\n    shd = OxmlElement(\"w:shd\")\n    shd.set(qn(\"w:fill\"), fill)\n    tcPr.append(shd)\n\ndef set_cell_text(cell, text, bold=False):\n    cell.text = \"\"\n    p = cell.paragraphs[0]\n    run = p.add_run(text)\n    run.bold = bold\n    run.font.size = Pt(10)\n\n# Criar PDF\nstyles = getSampleStyleSheet()\nstyles.add(ParagraphStyle(name='CenterTitle', parent=styles['Title'], alignment=TA_CENTER, fontSize=18, leading=22, spaceAfter=12))\nstyles.add(ParagraphStyle(name='CenterSub', parent=styles['Normal'], alignment=TA_CENTER, fontSize=10, textColor=colors.grey, spaceAfter=18))\nstyles.add(ParagraphStyle(name='Section', parent=styles['Heading2'], fontSize=13, spaceBefore=10, spaceAfter=8))\nstyles.add(ParagraphStyle(name='Body', parent=styles['Normal'], fontSize=10, leading=14))\n\ndoc = SimpleDocTemplate(pdf_path, pagesize=A4, rightMargin=2*cm, leftMargin=2*cm, topMargin=1.8*cm, bottomMargin=1.8*cm)\nstory = []\n\nstory.append(Paragraph(titulo, styles['CenterTitle']))\nstory.append(Paragraph(subtitulo, styles['CenterSub']))\nstory.append(Paragraph(f\"Gerado em: {data_geracao}\", styles['Body']))\nstory.append(Spacer(1, 0.4*cm))\n\nstory.append(Paragraph(\"Resumo Executivo\", styles['Section']))\ntable = Table(resumo, colWidths=[8*cm, 5*cm])\ntable.setStyle(TableStyle([\n    ('BACKGROUND', (0,0), (-1,0), colors.HexColor(\"#1F4E78\")),\n    ('TEXTCOLOR', (0,0), (-1,0), colors.white),\n    ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),\n    ('ALIGN', (0,0), (-1,-1), 'LEFT'),\n    ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor(\"#B7C9D6\")),\n    ('ROWBACKGROUNDS', (0,1), (-1,-1), [colors.whitesmoke, colors.HexColor(\"#EAF2F8\")]),\n    ('PADDING', (0,0), (-1,-1), 8),\n]))\nstory.append(table)\nstory.append(Spacer(1, 0.4*cm))\n\nstory.append(Paragraph(\"Vendas Mensais\", styles['Section']))\ntable2 = Table(vendas_mensais, colWidths=[4*cm, 3*cm, 4*cm, 2*cm])\ntable2.setStyle(TableStyle([\n    ('BACKGROUND', (0,0), (-1,0), colors.HexColor(\"#2F75B5\")),\n    ('TEXTCOLOR', (0,0), (-1,0), colors.white),\n    ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),\n    ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor(\"#B7C9D6\")),\n    ('ROWBACKGROUNDS', (0,1), (-1,-1), [colors.white, colors.HexColor(\"#F7FBFF\")]),\n    ('PADDING', (0,0), (-1,-1), 7),\n]))\nstory.append(table2)\nstory.append(Spacer(1, 0.4*cm))\n\nstory.append(Paragraph(\"Principais Produtos\", styles['Section']))\ntable3 = Table(principais_produtos, colWidths=[6*cm, 3*cm, 4*cm])\ntable3.setStyle(TableStyle([\n    ('BACKGROUND', (0,0), (-1,0), colors.HexColor(\"#385723\")),\n    ('TEXTCOLOR', (0,0), (-1,0), colors.white),\n    ('FONTNAME', (0,0), (-1,0), 'Helvetica-Bold'),\n    ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor(\"#B7C9D6\")),\n    ('ROWBACKGROUNDS', (0,1), (-1,-1), [colors.white, colors.HexColor(\"#F4F8F2\")]),\n    ('PADDING', (0,0), (-1,-1), 7),\n]))\nstory.append(table3)\nstory.append(Spacer(1, 0.4*cm))\n\nstory.append(Paragraph(\"Análise e Observações\", styles['Section']))\nfor item in analise:\n    story.append(Paragraph(f\"• {item}\", styles['Body']))\n    story.append(Spacer(1, 0.1*cm))\n\ndoc.build(story)\n\n# Criar DOCX\ndocument = Document()\nsection = document.sections[0]\nsection.top_margin = Cm(1.8)\nsection.bottom_margin = Cm(1.8)\nsection.left_margin = Cm(2)\nsection.right_margin = Cm(2)\n\n# Título\np = document.add_paragraph()\np.alignment = WD_ALIGN_PARAGRAPH.CENTER\nr = p.add_run(titulo)\nr.bold = True\nr.font.size = Pt(18)\n\np = document.add_paragraph()\np.alignment = WD_ALIGN_PARAGRAPH.CENTER\nr = p.add_run(subtitulo)\nr.italic = True\nr.font.size = Pt(10)\n\np = document.add_paragraph()\np.add_run(f\"Gerado em: {data_geracao}\").font.size = Pt(10)\n\ndocument.add_paragraph(\"Resumo Executivo\", style=\"Heading 2\")\ntable = document.add_table(rows=1, cols=2)\ntable.style = \"Table Grid\"\nhdr = table.rows[0].cells\nset_cell_text(hdr[0], \"Indicador\", bold=True)\nset_cell_text(hdr[1], \"Valor\", bold=True)\nfor row in resumo[1:]:\n    cells = table.add_row().cells\n    set_cell_text(cells[0], row[0])\n    set_cell_text(cells[1], row[1])\n\ndocument.add_paragraph(\"Vendas Mensais\", style=\"Heading 2\")\ntable = document.add_table(rows=1, cols=4)\ntable.style = \"Table Grid\"\nfor i, text in enumerate(vendas_mensais[0]):\n    set_cell_text(table.rows[0].cells[i], text, bold=True)\nfor row in vendas_mensais[1:]:\n    cells = table.add_row().cells\n    for i, text in enumerate(row):\n        set_cell_text(cells[i], text)\n\ndocument.add_paragraph(\"Principais Produtos\", style=\"Heading 2\")\ntable = document.add_table(rows=1, cols=3)\ntable.style = \"Table Grid\"\nfor i, text in enumerate(principais_produtos[0]):\n    set_cell_text(table.rows[0].cells[i], text, bold=True)\nfor row in principais_produtos[1:]:\n    cells = table.add_row().cells\n    for i, text in enumerate(row):\n        set_cell_text(cells[i], text)\n\ndocument.add_paragraph(\"Análise e Observações\", style=\"Heading 2\")\nfor item in analise:\n    document.add_paragraph(item, style=\"List Bullet\")\n\ndocument.save(docx_path)\n\nprint(f\"Arquivos gerados com sucesso:\\n- {pdf_path}\\n- {docx_path}\")",
+      "container_id": "cntr_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpncHQtNS40LW1pbmktb3BlbmFpLW9yZy0xO2NvbnRhaW5lcl9pZDpjbnRyXzZiMjFhNjcwMzgyMDgxOTM4ZDY3YTNhNGI3MDAyNzdlMGUyYTBjNTc2N2U1ZjI5Mg==",
+      "outputs": [
+        {
+          "logs": "Arquivos gerados com sucesso:\n- /mnt/data/vendas.pdf\n- /mnt/data/vendas.docx\n",
+          "type": "logs"
+        }
+      ],
+      "status": "completed",
+      "type": "code_interpreter_call"
+    },
+    {
+      "id": "msg_0eb01593b8ec1c24006b21a6785bc887d18152ed167f207509",
+      "content": [
+        {
+          "annotations": [
+            {
+              "container_id": "cntr_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpncHQtNS40LW1pbmktb3BlbmFpLW9yZy0xO2NvbnRhaW5lcl9pZDpjbnRyXzZiMjFhNjcwMzgyMDgxOTM4ZDY3YTNhNGI3MDAyNzdlMGUyYTBjNTc2N2U1ZjI5Mg==",
+              "end_index": 96,
+              "file_id": "cfile_6b21a678ae70819193f502ad5b2a0d98",
+              "filename": "vendas.pdf",
+              "start_index": 68,
+              "type": "container_file_citation"
+            },
+            {
+              "container_id": "cntr_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDpncHQtNS40LW1pbmktb3BlbmFpLW9yZy0xO2NvbnRhaW5lcl9pZDpjbnRyXzZiMjFhNjcwMzgyMDgxOTM4ZDY3YTNhNGI3MDAyNzdlMGUyYTBjNTc2N2U1ZjI5Mg==",
+              "end_index": 145,
+              "file_id": "cfile_6b21a678ae988191a58248beab58a17f",
+              "filename": "vendas.docx",
+              "start_index": 116,
+              "type": "container_file_citation"
+            }
+          ],
+          "text": "Pronto! Os arquivos foram gerados em `/mnt/data`:\n\n- [Baixar o PDF](sandbox:/mnt/data/vendas.pdf)\n- [Baixar o DOCX](sandbox:/mnt/data/vendas.docx)",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": "final_answer"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "required",
+  "tools": [
+    {
+      "container": {
+        "type": "auto",
+        "file_ids": null,
+        "memory_limit": null,
+        "network_policy": null
+      },
+      "type": "code_interpreter"
+    }
+  ],
+  "top_p": 0.98,
+  "max_output_tokens": null,
+  "previous_response_id": null,
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "none",
+    "mode": "standard",
+    "summary": null
+  },
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 3545,
+    "input_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0,
+      "cached_tokens_details": null,
+      "image_tokens": null,
+      "text_tokens": null,
+      "video_tokens": null,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 2297,
+    "output_tokens_details": {
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "text_tokens": null
+    },
+    "total_tokens": 5842,
+    "cost": null
+  },
+  "user": null,
+  "store": true,
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1797367417,
+  "frequency_penalty": 0.0,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_tool_calls": null,
+  "moderation": null,
+  "presence_penalty": 0.0,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "safety_identifier": null,
+  "service_tier": "default",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "top_logprobs": 0
+}
