@@ -1,0 +1,7 @@
+{
+  "GET /containers": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport con",
+  "POST /containers": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport con",
+  "GET /containers/{container}": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport con",
+  "GET /containers/{container}/files": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport con",
+  "GET /files": "HTTP 403 text/html; charset=UTF-8 <!doctype html><meta charset=\"utf-8\"><meta name=viewport con"
+}

@@ -1,0 +1,19 @@
+{
+  "memory_4g": {
+    "tentativa": 1,
+    "logs": [
+      "ram_gb 5.8 cpus 2\ndisco usage(total=33770192896, used=331776, free=32035098624)\nrede: nao gaierror\n"
+    ]
+  },
+  "memory_padrao": {
+    "tentativa": 1,
+    "logs": [
+      "ram_gb 2.9 cpus 2\ndisco usage(total=33770192896, used=331776, free=32035098624)\nrede: nao gaierror\n/mnt/data/r.docx\n"
+    ]
+  },
+  "base64_docx": {
+    "tamanho_logs": 50603,
+    "input_tokens": 35633,
+    "output_tokens": 75
+  }
+}
