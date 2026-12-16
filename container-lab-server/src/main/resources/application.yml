@@ -1,0 +1,52 @@
+# ════════════════════════════════════════════════════════════════════════════════
+#  container-lab-server: configuração padrão
+#
+#  Chave e URL vêm do ambiente ou do .env na raiz do repositório (modelo em ../.env.example).
+#  Variável exportada no terminal tem prioridade sobre o .env.
+# ════════════════════════════════════════════════════════════════════════════════
+
+lab:
+  # ── 1. Modelo (OpenAI ou proxy compatível) ──────────────────────────────────────
+  openai:
+    base-url: ${OPENAI_BASE_URL:https://api.openai.com/v1}
+    api-key: ${OPENAI_API_KEY:}
+    model: ${OPENAI_MODEL:gpt-5.4-mini}
+    timeout: ${OPENAI_TIMEOUT_SECONDS:180}s
+
+  # ── 2. Containers (code interpreter) ────────────────────────────────────────────
+  container:
+    # A OpenAI descarta o container depois de 20 min sem uso (docs/achados.md).
+    idle-timeout: 20m
+    # Roteamento fixo: pede ao LiteLLM o deployment que criou o container (ex.: gpt-5.4-mini-openai-org-1).
+    # Sem ele o proxy balanceia entre as orgs e o reuso falha quando cai na outra.
+    pin-deployment: ${LAB_PIN_DEPLOYMENT:true}
+    # Sufixo dos deployments no LiteLLM: <modelo><sufixo><n>. Vazio = API da OpenAI direta (sem orgs).
+    deployment-suffix: ${LAB_DEPLOYMENT_SUFFIX:-openai-org-}
+    # Preço de uma sessão de container de 1 GB (US$), só para o painel estimar a economia do reuso.
+    session-price-usd: 0.03
+    janitor-interval: 30s
+
+  # ── 3. Conversa ────────────────────────────────────────────────────────────────
+  conversation:
+    history-turns: 10
+    web-origin: ${LAB_WEB_ORIGIN:http://localhost:5174}
+
+# ── 4. Servidor ────────────────────────────────────────────────────────────────
+spring:
+  application:
+    name: container-lab-server
+  config:
+    import:
+      - optional:file:.env[.properties]
+      - optional:file:../.env[.properties]
+  threads:
+    virtual:
+      enabled: true
+
+server:
+  address: 127.0.0.1
+  port: 8081
+
+logging:
+  level:
+    io.github.caiomc.containerlab: INFO
