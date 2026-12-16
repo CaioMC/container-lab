@@ -1,0 +1,866 @@
+{
+  "container-lab-server/pom.xml": {
+    "mtime": 1797420208.0089352,
+    "seen": 1797422778.323354,
+    "ast_hash": "cd5e8023b5dd085fe8f398c78cdb20b7",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/ContainerLabApplication.java": {
+    "mtime": 1797420274.1947875,
+    "seen": 1797422778.3233624,
+    "ast_hash": "6adb428d1438a7068a34a4143b7932aa",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/config/ContainerConfig.java": {
+    "mtime": 1797420564.6861038,
+    "seen": 1797422778.3233666,
+    "ast_hash": "689a0a9520fd92914894d983144af5ba",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/config/ContainerProperties.java": {
+    "mtime": 1797420564.683104,
+    "seen": 1797422778.3233702,
+    "ast_hash": "4fef4b5e33fc5c4145e3498c6b78d146",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/events/ConversationContainerEventsAdapter.java": {
+    "mtime": 1797420564.696104,
+    "seen": 1797422778.3233736,
+    "ast_hash": "34a985b9776a441f2ce6d3a8cb9ec902",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/openai/OpenAiContainerFileAdapter.java": {
+    "mtime": 1797422638.0114615,
+    "seen": 1797422778.3233774,
+    "ast_hash": "a3dc12b0bde076d33fb9dc118e94cc9d",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/persistence/InMemoryContainerFileRepository.java": {
+    "mtime": 1797420564.680104,
+    "seen": 1797422778.3233812,
+    "ast_hash": "f77c4a5c4718c31a9e2775bf6517a359",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/persistence/InMemoryContainerSessionRepository.java": {
+    "mtime": 1797420564.677104,
+    "seen": 1797422778.323384,
+    "ast_hash": "4e23ad6b6bb83e2ee4dde4a83f93989c",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/scheduling/ContainerJanitor.java": {
+    "mtime": 1797420564.691104,
+    "seen": 1797422778.3233874,
+    "ast_hash": "0fbe3b98c34c8619fb094ebaefb0b8a8",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/web/controller/ContainerController.java": {
+    "mtime": 1797420581.2121353,
+    "seen": 1797422778.3233905,
+    "ast_hash": "f4d74d57fde02ad17dfc39f82c12e696",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/web/handler/ContainerExceptionHandler.java": {
+    "mtime": 1797420581.2181354,
+    "seen": 1797422778.3233938,
+    "ast_hash": "4446c32c893364df6f9c3189b694bd23",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/web/mapper/ContainerWebMapper.java": {
+    "mtime": 1797420581.1861353,
+    "seen": 1797422778.3233974,
+    "ast_hash": "4c4f0e58a63970508f45b5f6cb0752c1",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/web/response/ContainerPanelResponse.java": {
+    "mtime": 1797420581.1831353,
+    "seen": 1797422778.3234007,
+    "ast_hash": "9d561a18b6dee0f2ba2fc7a3a2321449",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/container/web/response/ContainerResponse.java": {
+    "mtime": 1797420581.1811352,
+    "seen": 1797422778.323404,
+    "ast_hash": "6b45da4cff48d2ca36fb9238dc010a2c",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/config/ConversationConfig.java": {
+    "mtime": 1797420602.6541722,
+    "seen": 1797422778.323407,
+    "ast_hash": "fc2b3d9fe628b2660b02887df4453424",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/config/ConversationProperties.java": {
+    "mtime": 1797420602.6511722,
+    "seen": 1797422778.3234103,
+    "ast_hash": "1c533a135389077863d419926bfb1836",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/openai/OpenAiCodeInterpreterAdapter.java": {
+    "mtime": 1797420533.7250383,
+    "seen": 1797422778.3234138,
+    "ast_hash": "45d924f78eb2e8d4f3e7ddd5c1808dc9",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/openai/mapper/CodeInterpreterStreamReader.java": {
+    "mtime": 1797420533.7190385,
+    "seen": 1797422778.323417,
+    "ast_hash": "7faade6abd7e5d19e2dacba64323554b",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/openai/mapper/ResponsesRequestMapper.java": {
+    "mtime": 1797420533.7160385,
+    "seen": 1797422778.3234205,
+    "ast_hash": "1e9ad737af1e72640fcf876928d474ee",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/openai/mapper/ResponsesResultParser.java": {
+    "mtime": 1797420533.7220385,
+    "seen": 1797422778.3234239,
+    "ast_hash": "d5f1498e1ece80fd9bd3518e05d3df7f",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/persistence/InMemoryConversationRepository.java": {
+    "mtime": 1797420602.6481721,
+    "seen": 1797422778.323427,
+    "ast_hash": "f761081c15c7762216e00a0986075360",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/persistence/InMemoryEventStore.java": {
+    "mtime": 1797420602.645172,
+    "seen": 1797422778.32343,
+    "ast_hash": "ad9db540e9f28cc00f73048661c2f9c6",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/web/controller/ConversationController.java": {
+    "mtime": 1797420602.6631722,
+    "seen": 1797422778.3234396,
+    "ast_hash": "3d2afd02b25c4d710ba62ce6769479c2",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/web/handler/ConversationExceptionHandler.java": {
+    "mtime": 1797420602.665172,
+    "seen": 1797422778.3234427,
+    "ast_hash": "c79c85381c2470a7a78bbe74bfb2d7fa",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/web/mapper/ConversationWebMapper.java": {
+    "mtime": 1797420602.6601722,
+    "seen": 1797422778.3234458,
+    "ast_hash": "ef75d34de0bf4648dd49878063885742",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/web/response/ConversationResponse.java": {
+    "mtime": 1797420602.6571722,
+    "seen": 1797422778.3234491,
+    "ast_hash": "c506c0bdded5aaf452e75401a7dcec71",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/handler/ConversationWebSocketHandler.java": {
+    "mtime": 1797420633.076218,
+    "seen": 1797422778.3234525,
+    "ast_hash": "2dd6a08ffe4c435e34932daa91ba148d",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/handler/WebSocketConfig.java": {
+    "mtime": 1797420633.079218,
+    "seen": 1797422778.3234558,
+    "ast_hash": "d404554552f1e71062b82ea02810c9e7",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/mapper/EventMessageMapper.java": {
+    "mtime": 1797420633.072218,
+    "seen": 1797422778.323459,
+    "ast_hash": "8118b10f0c4209e0fa1aaf3bbc6c2723",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/message/AckMessage.java": {
+    "mtime": 1797420633.0552177,
+    "seen": 1797422778.3234622,
+    "ast_hash": "67a7e8e6d3c511b42f43d973ad290b8c",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/message/ClientCommandMessage.java": {
+    "mtime": 1797420633.069218,
+    "seen": 1797422778.323465,
+    "ast_hash": "138d4af0a1af453c11b2aa716e96aa4c",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/message/EventMessage.java": {
+    "mtime": 1797420644.9154737,
+    "seen": 1797422778.3234684,
+    "ast_hash": "027cc02df9b7384e0df4a0a070972d3c",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/conversation/websocket/message/NackMessage.java": {
+    "mtime": 1797420633.059218,
+    "seen": 1797422778.3234718,
+    "ast_hash": "e5179cacf9b8d23ad8a92ed1d784a5b3",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/config/OpenAiProperties.java": {
+    "mtime": 1797420506.100975,
+    "seen": 1797422778.323475,
+    "ast_hash": "12d982e17a507c638115087a689da535",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/config/SharedConfig.java": {
+    "mtime": 1797420506.103975,
+    "seen": 1797422778.3234782,
+    "ast_hash": "4af20638a82d2ab188717610c523fb08",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/openai/OpenAiHttpClient.java": {
+    "mtime": 1797420506.086668,
+    "seen": 1797422778.3234813,
+    "ast_hash": "9e28b9e18a06916a587bfa4f33c04e71",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/openai/OpenAiSettings.java": {
+    "mtime": 1797420506.094975,
+    "seen": 1797422778.3234842,
+    "ast_hash": "9eac51849d1cd4ca8e55ed37a7c5ee02",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/openai/ProxyIds.java": {
+    "mtime": 1797420506.097975,
+    "seen": 1797422778.323487,
+    "ast_hash": "a5add2217c09ccfc547003059632ae9d",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/openai/exception/OpenAiApiException.java": {
+    "mtime": 1797420506.0509748,
+    "seen": 1797422778.3234901,
+    "ast_hash": "cb04b2c94b1c1e5457806559abc1939a",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/adapters/shared/openai/exception/OpenAiNotConfiguredException.java": {
+    "mtime": 1797420506.052975,
+    "seen": 1797422778.323493,
+    "ast_hash": "6da8a20d686b4287568aac2eb453d740",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/application/ContainerFileService.java": {
+    "mtime": 1797420332.4076436,
+    "seen": 1797422778.3234959,
+    "ast_hash": "03fab8c551a376f426435e52a48f241a",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/application/ContainerLifecycleService.java": {
+    "mtime": 1797420459.8639028,
+    "seen": 1797422778.323499,
+    "ast_hash": "f36d4af7efe0412817f9497473e602c6",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/application/ContainerQueryService.java": {
+    "mtime": 1797420332.4116437,
+    "seen": 1797422778.3235018,
+    "ast_hash": "afa88e9770daf82d1970657aa38031dd",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/application/ContainerSettings.java": {
+    "mtime": 1797420332.4026437,
+    "seen": 1797422778.3235161,
+    "ast_hash": "f4fce7fbe9fbd4b780b5cc9d2e51cd5f",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/domain/exception/ContainerFileNotFoundException.java": {
+    "mtime": 1797420274.2067876,
+    "seen": 1797422778.3235192,
+    "ast_hash": "f199ef0984fd7c793988f5b1c9149057",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/domain/exception/FileUnavailableException.java": {
+    "mtime": 1797420274.2107875,
+    "seen": 1797422778.3235223,
+    "ast_hash": "fe4a800010ce11b53b009fa3e3b45991",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/domain/model/ContainerFile.java": {
+    "mtime": 1797420274.2047875,
+    "seen": 1797422778.3235252,
+    "ast_hash": "ee39fc884f3c1f7892e901b12aca4634",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/domain/model/ContainerSession.java": {
+    "mtime": 1797420274.1997876,
+    "seen": 1797422778.3235283,
+    "ast_hash": "7188da6c166ae28339e953a515d15b78",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/domain/model/ContainerStatus.java": {
+    "mtime": 1797420274.1967876,
+    "seen": 1797422778.323531,
+    "ast_hash": "7c157caf7850c9c3442e778d865f936b",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/domain/model/FileDelivery.java": {
+    "mtime": 1797420274.2017875,
+    "seen": 1797422778.3235338,
+    "ast_hash": "6dd139b9b8a6b48fb646e303307a7788",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/port/event/ContainerEventsPort.java": {
+    "mtime": 1797420304.3077145,
+    "seen": 1797422778.3235369,
+    "ast_hash": "3dee4a4fb4ce22ac88411e6781189d83",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/port/file/ContainerFilePort.java": {
+    "mtime": 1797420304.3047144,
+    "seen": 1797422778.32354,
+    "ast_hash": "3e7813143bc443fdf6fa3499e028005d",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/port/file/FetchedFile.java": {
+    "mtime": 1797420304.3017147,
+    "seen": 1797422778.323543,
+    "ast_hash": "8d287b0134a15cc7f26d04df91da1577",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/port/repository/ContainerFileRepository.java": {
+    "mtime": 1797420304.2977145,
+    "seen": 1797422778.3235464,
+    "ast_hash": "f8a7d0cf905973453c7019b6977ddf04",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/port/repository/ContainerSessionRepository.java": {
+    "mtime": 1797420304.2957146,
+    "seen": 1797422778.3235495,
+    "ast_hash": "390f059273248e55f2287c8e98883c5e",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/ChooseContainerUseCase.java": {
+    "mtime": 1797420304.3367145,
+    "seen": 1797422778.3235526,
+    "ast_hash": "b9c641855ba24c6c877b5f8c00c411cf",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/CollectFileUseCase.java": {
+    "mtime": 1797420304.3377144,
+    "seen": 1797422778.3235555,
+    "ast_hash": "822177b77ede92392d2ab0fa42b4b636",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/ExpireContainersUseCase.java": {
+    "mtime": 1797420304.3383405,
+    "seen": 1797422778.3235586,
+    "ast_hash": "91da88c23de6217317fb2ccd14dd5a9f",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/GetContainerFileUseCase.java": {
+    "mtime": 1797420304.338868,
+    "seen": 1797422778.3235614,
+    "ast_hash": "e174dc5d26ca206f52066a31131804c0",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/ListContainersUseCase.java": {
+    "mtime": 1797420304.339334,
+    "seen": 1797422778.3235645,
+    "ast_hash": "c017429b228e7b9e1b19950282afab8b",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/RecordContainerUseCase.java": {
+    "mtime": 1797420304.3397145,
+    "seen": 1797422778.3235676,
+    "ast_hash": "6a11beeacd1054e148e014fe822710cc",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/command/ChooseContainerCommand.java": {
+    "mtime": 1797420459.8299026,
+    "seen": 1797422778.3235705,
+    "ast_hash": "728c28da473b122d5d7ec991913b0efa",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/command/CollectFileCommand.java": {
+    "mtime": 1797420304.3177145,
+    "seen": 1797422778.3235736,
+    "ast_hash": "9c9908e17dd58105d740e77beac673a7",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/command/UsedContainerCommand.java": {
+    "mtime": 1797420304.3147144,
+    "seen": 1797422778.3235767,
+    "ast_hash": "6a74876e86df690af8490a298b0b56c3",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/result/ContainerChoice.java": {
+    "mtime": 1797420304.3207145,
+    "seen": 1797422778.3235795,
+    "ast_hash": "4362c246680f9b48c4374e4e2da12056",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/container/usecase/result/ContainerPanel.java": {
+    "mtime": 1797420304.3237145,
+    "seen": 1797422778.3235826,
+    "ast_hash": "473cd5a167771bd204c3f36898c46f9e",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/application/ConversationEventHubService.java": {
+    "mtime": 1797420406.885777,
+    "seen": 1797422778.3235884,
+    "ast_hash": "21b784dd5781dd73ba8b9a4dd0f77bb5",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/application/ConversationService.java": {
+    "mtime": 1797420406.882777,
+    "seen": 1797422778.3235917,
+    "ast_hash": "e7fe6e4dbe35bcca6bdd6bf37affac6e",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/application/ConversationSettings.java": {
+    "mtime": 1797420406.878777,
+    "seen": 1797422778.3235948,
+    "ast_hash": "769b4b65e86e6749a5baf457cddf6b87",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/application/SendMessageService.java": {
+    "mtime": 1797420459.8769028,
+    "seen": 1797422778.323598,
+    "ast_hash": "bab09646d79b6e81115b67dc34092815",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/application/TurnRequest.java": {
+    "mtime": 1797420459.8739028,
+    "seen": 1797422778.323601,
+    "ast_hash": "df7349d1011071944b33d7deb9a72814",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/application/TurnRunner.java": {
+    "mtime": 1797420835.8504753,
+    "seen": 1797422778.3236039,
+    "ast_hash": "3e1a21a9f21da8fbe742514fcf8fc8db",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/exception/ContainerUnavailableException.java": {
+    "mtime": 1797420382.7466993,
+    "seen": 1797422778.3236072,
+    "ast_hash": "7effe96ad456daefa8e7b7d3fda01981",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/exception/ConversationNotFoundException.java": {
+    "mtime": 1797420382.7396994,
+    "seen": 1797422778.3236103,
+    "ast_hash": "6dd2dd3176f1fc1180899ee9a1fd87b3",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/exception/TurnInProgressException.java": {
+    "mtime": 1797420382.7436993,
+    "seen": 1797422778.3236134,
+    "ast_hash": "b40e98bc88a882fd8a8ea0f1d5f0ffae",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/model/ChatMessage.java": {
+    "mtime": 1797420382.7306993,
+    "seen": 1797422778.3236167,
+    "ast_hash": "132fab30ae1671c1c54d98c308aa856f",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/model/Conversation.java": {
+    "mtime": 1797420382.7226992,
+    "seen": 1797422778.3236198,
+    "ast_hash": "1cad3d28d358e9e09e8d2d63d540f5f2",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/model/ConversationEvent.java": {
+    "mtime": 1797420382.7276993,
+    "seen": 1797422778.323623,
+    "ast_hash": "b13d12d487e4df6197c5eeb43d005695",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/model/EventType.java": {
+    "mtime": 1797420382.7256992,
+    "seen": 1797422778.3236258,
+    "ast_hash": "dea59a3210c3ff9c9c0fb1126a075e3d",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/policy/Payloads.java": {
+    "mtime": 1797420382.7336993,
+    "seen": 1797422778.3236291,
+    "ast_hash": "a6097a89811e2b9dc9590bf0916366d4",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/domain/policy/SandboxLinks.java": {
+    "mtime": 1797420382.7366993,
+    "seen": 1797422778.3236318,
+    "ast_hash": "d7bb2b6eb8caebe2baa3313dfb17bcc8",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/event/EventStorePort.java": {
+    "mtime": 1797420382.7496994,
+    "seen": 1797422778.323635,
+    "ast_hash": "3896eabcb210176982ebce6bf02cd1fd",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/model/CodeModelPort.java": {
+    "mtime": 1797420382.7696993,
+    "seen": 1797422778.3236384,
+    "ast_hash": "7f4d90b5277e89fc7e7a48c87376a325",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/model/ModelListener.java": {
+    "mtime": 1797420382.7666993,
+    "seen": 1797422778.3236415,
+    "ast_hash": "0fdca3206229aaba07a0e305ef7d0ce4",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/model/dto/GeneratedFile.java": {
+    "mtime": 1797420382.7586994,
+    "seen": 1797422778.3236446,
+    "ast_hash": "f3a39752954d7c30f1b5e0739ecbae60",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/model/dto/ModelResult.java": {
+    "mtime": 1797420382.7636993,
+    "seen": 1797422778.323648,
+    "ast_hash": "50f20ec8aa8773d0767f79d1f9b03788",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/model/dto/ModelTurn.java": {
+    "mtime": 1797420382.7556994,
+    "seen": 1797422778.323653,
+    "ast_hash": "69da0bf6361285f4c50eefff14ab01ce",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/model/dto/ModelUsage.java": {
+    "mtime": 1797420382.7616994,
+    "seen": 1797422778.3236558,
+    "ast_hash": "fe5ba5072a3708d252d07dcc044f27ab",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/port/repository/ConversationRepository.java": {
+    "mtime": 1797420382.7526994,
+    "seen": 1797422778.3236592,
+    "ast_hash": "87af6010f48c54f70bc87982be5ef5b4",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/ConversationEventListener.java": {
+    "mtime": 1797420406.867777,
+    "seen": 1797422778.323662,
+    "ast_hash": "4b2451e2e0a30de32df0f9fe0a9a2479",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/ConversationWatch.java": {
+    "mtime": 1797420406.869777,
+    "seen": 1797422778.3236651,
+    "ast_hash": "11f56c644dafa13b479336b18cca5619",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/CreateConversationUseCase.java": {
+    "mtime": 1797420406.853777,
+    "seen": 1797422778.3236682,
+    "ast_hash": "36830b40ad8d21b30e1af312435e5fb0",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/ListConversationsUseCase.java": {
+    "mtime": 1797420406.856777,
+    "seen": 1797422778.3236713,
+    "ast_hash": "4e1e785427f19f6452093c3c5dbd8977",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/PublishEventUseCase.java": {
+    "mtime": 1797420406.875777,
+    "seen": 1797422778.3236742,
+    "ast_hash": "8e0c4e231df5e4e1e0693fb19e44c8b5",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/SendMessageUseCase.java": {
+    "mtime": 1797420406.862777,
+    "seen": 1797422778.3236768,
+    "ast_hash": "f91ccca7fc62d0e812bbcedd088e4bb2",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/WatchConversationUseCase.java": {
+    "mtime": 1797420406.872777,
+    "seen": 1797422778.32368,
+    "ast_hash": "c51756beec8c87458fb0ed5dfb21de8b",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/command/SendMessageCommand.java": {
+    "mtime": 1797420406.859777,
+    "seen": 1797422778.323683,
+    "ast_hash": "80cdd4e0c2e54d5f68f72985fecbc8bc",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/java/io/github/caiomc/containerlab/core/conversation/usecase/command/WatchConversationCommand.java": {
+    "mtime": 1797420406.865777,
+    "seen": 1797422778.3236861,
+    "ast_hash": "85dd04bad5cf641ec6ee78688c272a09",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/main/resources/application.yml": {
+    "mtime": 1797420208.0129352,
+    "seen": 1797422778.323689,
+    "ast_hash": "e1706677be845def83159304270c4996",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/adapters/container/openai/OpenAiContainerFileAdapterTest.java": {
+    "mtime": 1797422638.0120893,
+    "seen": 1797422778.323692,
+    "ast_hash": "9f81185222a55bf5f0b38307e39c8b69",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/adapters/container/web/controller/ContainerControllerTest.java": {
+    "mtime": 1797421067.100929,
+    "seen": 1797422778.3236952,
+    "ast_hash": "ce4789f943e7acbf2955be8809f40266",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/adapters/conversation/openai/OpenAiCodeInterpreterAdapterTest.java": {
+    "mtime": 1797422134.4637396,
+    "seen": 1797422778.3236978,
+    "ast_hash": "4116a5582164720d6b9dba0734490a9b",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/adapters/shared/openai/ProxyIdsTest.java": {
+    "mtime": 1797421020.5278072,
+    "seen": 1797422778.3237007,
+    "ast_hash": "33b465f701a7be380fdd28093ac5eeae",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/container/application/ContainerFileServiceTest.java": {
+    "mtime": 1797420895.2483609,
+    "seen": 1797422778.323704,
+    "ast_hash": "922de91a3ed2371ccf0bd0198e88add4",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/container/application/ContainerLifecycleServiceTest.java": {
+    "mtime": 1797420895.243361,
+    "seen": 1797422778.3237069,
+    "ast_hash": "38f9fa4064e90efdabe0bae8cbaaae02",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/container/application/ContainerTestDoubles.java": {
+    "mtime": 1797420895.234361,
+    "seen": 1797422778.32371,
+    "ast_hash": "862adfd2a6ba96d8833b6d2f1b2c2a80",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/container/domain/model/ContainerSessionTest.java": {
+    "mtime": 1797420895.231361,
+    "seen": 1797422778.323713,
+    "ast_hash": "4f9228d95097c39de6dd5f460e1fc59f",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/conversation/application/ContainerFixtures.java": {
+    "mtime": 1797420957.3506052,
+    "seen": 1797422778.3237162,
+    "ast_hash": "2f08a6c9f1ba0298e28d26617a97cf4f",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/conversation/application/ConversationTestDoubles.java": {
+    "mtime": 1797420957.3466053,
+    "seen": 1797422778.3237193,
+    "ast_hash": "9a5e82df6fc2d483b80ba1f6b353467d",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/conversation/application/SendMessageServiceTest.java": {
+    "mtime": 1797420957.3646052,
+    "seen": 1797422778.3237221,
+    "ast_hash": "ad0e54fed8d624a4fd75718d364b7253",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/core/conversation/application/TurnRunnerTest.java": {
+    "mtime": 1797420957.3596053,
+    "seen": 1797422778.3237262,
+    "ast_hash": "92d9962d833112081a4357992156da9c",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/it/LiveContainerIT.java": {
+    "mtime": 1797421159.8887467,
+    "seen": 1797422778.323729,
+    "ast_hash": "48cf20f791542a3a9f095c5a35539539",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/support/FakeOpenAi.java": {
+    "mtime": 1797421020.5248072,
+    "seen": 1797422778.3237321,
+    "ast_hash": "ef55887d291251bd49debecb265cd406",
+    "semantic_hash": ""
+  },
+  "container-lab-server/src/test/java/io/github/caiomc/containerlab/support/MutableClock.java": {
+    "mtime": 1797420895.227361,
+    "seen": 1797422778.323735,
+    "ast_hash": "0d67a341cb36954e794932d5f22679a6",
+    "semantic_hash": ""
+  },
+  "container-lab-web/package.json": {
+    "mtime": 1797421116.3050356,
+    "seen": 1797422778.3237379,
+    "ast_hash": "fe18b5b1ecf7941ff2bd54dd07d307ea",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/api/conversationSocket.ts": {
+    "mtime": 1797421116.3280356,
+    "seen": 1797422778.3237407,
+    "ast_hash": "d800528e24ca96572a7a8cf5168b88ff",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/api/http.ts": {
+    "mtime": 1797421145.3860886,
+    "seen": 1797422778.3237436,
+    "ast_hash": "d497d2ef69cd4222dac8f45ea7a2845c",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/App.tsx": {
+    "mtime": 1797421212.6641853,
+    "seen": 1797422778.323746,
+    "ast_hash": "b2660333be4e8739449ed6369c41ab02",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/ChatView.tsx": {
+    "mtime": 1797421212.6611853,
+    "seen": 1797422778.3237488,
+    "ast_hash": "974dbfdbfdba20e9b89ed51a1edc028e",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/CodeBlock.tsx": {
+    "mtime": 1797421189.5641558,
+    "seen": 1797422778.3237517,
+    "ast_hash": "49d73d5325e7de66b271e94d038247d0",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/Composer.tsx": {
+    "mtime": 1797421189.576156,
+    "seen": 1797422778.3237548,
+    "ast_hash": "3dc6ed1c6b5c30e0fc2a4b1c5be72194",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/ContainerCard.test.tsx": {
+    "mtime": 1797422374.9493504,
+    "seen": 1797422778.3237576,
+    "ast_hash": "e1e95a115a30da6bdbaa575bd8dbf369",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/ContainerCard.tsx": {
+    "mtime": 1797422374.941636,
+    "seen": 1797422778.3237607,
+    "ast_hash": "eaf851961ff21f32d854c1adb10d3270",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/ContainerPanel.test.tsx": {
+    "mtime": 1797421270.230494,
+    "seen": 1797422778.3237634,
+    "ast_hash": "ad807ec84a8c890285a64a68362c8600",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/ContainerPanel.tsx": {
+    "mtime": 1797421189.5731559,
+    "seen": 1797422778.323766,
+    "ast_hash": "222d42d340122c6c2e5ce12bfafb479a",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/FileList.tsx": {
+    "mtime": 1797421189.5671558,
+    "seen": 1797422778.3237689,
+    "ast_hash": "a6908e6a21ddc2bba1768d0e34db1ce1",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/components/MessageText.tsx": {
+    "mtime": 1797421212.6581852,
+    "seen": 1797422778.323772,
+    "ast_hash": "12b30415deee968508a458ca5ee4faa5",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/domain/conversationReducer.test.ts": {
+    "mtime": 1797421253.467228,
+    "seen": 1797422778.3237748,
+    "ast_hash": "0782ba409b912ffe3a891f8dae250a7b",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/domain/conversationReducer.ts": {
+    "mtime": 1797421145.3890886,
+    "seen": 1797422778.3237777,
+    "ast_hash": "004343a95bcbb9cd2ddff46b851972ef",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/domain/events.ts": {
+    "mtime": 1797421145.3830886,
+    "seen": 1797422778.3237805,
+    "ast_hash": "ba5ba7b843efe4e31f548dae4a0a467f",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/domain/format.ts": {
+    "mtime": 1797421189.5701559,
+    "seen": 1797422778.3237834,
+    "ast_hash": "4e521d6daf888482f2be3ab4565a4082",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/main.tsx": {
+    "mtime": 1797421116.3180356,
+    "seen": 1797422778.3237863,
+    "ast_hash": "fe472dea8233201e86ea2c4dac49cf08",
+    "semantic_hash": ""
+  },
+  "container-lab-web/src/setupTests.ts": {
+    "mtime": 1797421116.3175573,
+    "seen": 1797422778.3237891,
+    "ast_hash": "2c271435e60d9aeb6cd3a5e1e122a5c0",
+    "semantic_hash": ""
+  },
+  "container-lab-web/tsconfig.json": {
+    "mtime": 1797421097.6849742,
+    "seen": 1797422778.3238003,
+    "ast_hash": "248451550376206e16b96df4c6d767c9",
+    "semantic_hash": ""
+  },
+  "container-lab-web/vite.config.ts": {
+    "mtime": 1797421116.3080356,
+    "seen": 1797422778.323805,
+    "ast_hash": "cf75991922b6a3d2984bf08023fd74dc",
+    "semantic_hash": ""
+  },
+  "scripts/probe_proxy.py": {
+    "mtime": 1797422221.3392332,
+    "seen": 1797422778.323809,
+    "ast_hash": "110e0e5476e4efe061ef8cd2c73596b6",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1797422771.550109,
+    "seen": 1797422778.3238118,
+    "ast_hash": "67d88e9d0760c3ba54c75dfd9551c1c5",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797422796.4890995,
+    "seen": 1797422829.302844,
+    "ast_hash": "a490e3c31283bf09fe158d4b2cb6e50d",
+    "semantic_hash": ""
+  },
+  "container-lab-web/index.html": {
+    "mtime": 1797421116.3120356,
+    "seen": 1797422778.3238173,
+    "ast_hash": "2383fd2b0022eaaaf7f6c1d14ec33faf",
+    "semantic_hash": ""
+  },
+  "docs/achados.md": {
+    "mtime": 1797422763.3406186,
+    "seen": 1797422778.32382,
+    "ast_hash": "400ba86cc282bc6b11b8650480497630",
+    "semantic_hash": ""
+  },
+  "docs/sequencias.md": {
+    "mtime": 1797422319.0022814,
+    "seen": 1797422778.3238227,
+    "ast_hash": "bef31c8c44471b034847ce9f234bf672",
+    "semantic_hash": ""
+  },
+  "container-lab-web/public/favicon.svg": {
+    "mtime": 1797421116.3150356,
+    "seen": 1797422778.3238256,
+    "ast_hash": "572a79292951a46cf9ed7548d9b9b6cc",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1797422796.4855163,
+    "seen": 1797422829.3023322,
+    "ast_hash": "2e7636fa3a6a515c671f7351be4d72f8",
+    "semantic_hash": ""
+  },
+  "container-lab-web/package-lock.json": {
+    "mtime": 1797421145.053088,
+    "seen": 1797422778.3238287,
+    "ast_hash": "3b4412ebc9da7cb68021d9b4eaff14ab",
+    "semantic_hash": ""
+  }
+}
