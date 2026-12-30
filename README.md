@@ -24,7 +24,9 @@ POC para entender, na prática, o container da OpenAI (tool `code_interpreter` d
 a API `/v1/containers`) passando pelo proxy LiteLLM da DTA: como nasce, quanto tempo vive, o que
 cabe nele, o que devolve e quando dá para reaproveitá-lo para economizar.
 
-**Os achados estão em [`docs/achados.md`](docs/achados.md).** Em poucas linhas:
+**Os achados estão em [`docs/achados.md`](docs/achados.md).** Para quem nunca viu o assunto, comece pelo
+[tutorial passo a passo](docs/tutorial-container.md) (construção, requisição, execução, retorno, exibição e ciclo de vida, com
+exemplos reais da POC). Em poucas linhas:
 
 | Ideia | O que a POC mostrou |
 |---|---|
@@ -108,7 +110,7 @@ container-lab/
 ├── 🖥️ container-lab-server/   Java 21 + Spring Boot 3.5, Clean Architecture por domínio
 ├── 🌐 container-lab-web/      React 19 + Vite: chat, cartões e painel de containers
 ├── 🔬 scripts/probe_proxy.py  sonda do proxy (sem dependências)
-└── 📚 docs/                   achados, sequências, saídas da sonda e screenshots
+└── 📚 docs/                   tutorial, achados, sequências, saídas da sonda e screenshots
 ```
 
 O servidor reaproveita do Nexo o cliente HTTP da OpenAI, o protocolo do WebSocket (eventos
@@ -154,6 +156,7 @@ user.message → SendMessageService → TurnRunner
 | O pedido à Responses API (roteamento fixo) | `adapters/conversation/openai/mapper/ResponsesRequestMapper.java` |
 | Os ids de 189 caracteres do LiteLLM | `adapters/shared/openai/ProxyIds.java` |
 | O base64 pelos logs | `adapters/container/openai/OpenAiContainerFileAdapter.java` |
+| O tutorial passo a passo | [`docs/tutorial-container.md`](docs/tutorial-container.md) |
 | Os fluxos classe a classe | [`docs/sequencias.md`](docs/sequencias.md) |
 
 ## 5. Testes
